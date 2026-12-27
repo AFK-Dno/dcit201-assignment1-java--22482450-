@@ -246,7 +246,7 @@ Notification is abstract: it has methods with no body (getChannel(), isValidReci
 
 # How AI was used.
 
-AI was used to help explain instructions that were unclear. It was also used to explain error messages and suggestions on how to fix the errors.
+AI was used to help explain instructions that were unclear. It was also used to explain error messages and give suggestions on how to fix the errors and write code better.
 
-# Public repository link:
-git@github.com:AFK-Dno/dcit201-assignment1-java--22482450-.git 
+# Public repository link
+https://github.com/AFK-Dno/dcit201-assignment1-java--22482450-
