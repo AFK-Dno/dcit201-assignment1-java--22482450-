@@ -242,3 +242,11 @@ Demo.java:3: error: Notification is abstract; cannot be instantiated
 1 error
 
 Notification is abstract: it has methods with no body (getChannel(), isValidRecipient(), getCost()), so Java does not allow an object of it. We create a subclass object instead.Notification is an abstract class because all notifications share fields, a constructor and the send() code. Schedulable is an interface because it is only an ability that some channels have (SMS and email, not push). A class can extend only one class but can implement several interfaces
+
+
+# How AI was used.
+
+AI was used to help explain instructions that were unclear. It was also used to explain error messages and suggestions on how to fix the errors.
+
+# Public repository link:
+git@github.com:AFK-Dno/dcit201-assignment1-java--22482450-.git 
